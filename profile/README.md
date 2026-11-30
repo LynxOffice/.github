@@ -1,18 +1,22 @@
 # LynxOffice
 
-**A native office suite for Mac and Windows, with on-device AI.** Powered by KDAN.
+**An AI-ready office suite for Mac and Windows.** Powered by KDAN.
 
-LynxOffice opens, edits and saves Word, Excel, PowerPoint and PDF files in their original format. It never uploads your documents, and its AI tools run on your device. Learn more at [lynxoffice.com](https://lynxoffice.com).
+LynxOffice is a native office suite for creating, opening, editing, and saving Word, Excel, and PowerPoint files in their original formats. You can also work with Markdown and images and view PDFs. On Mac, you can annotate, redact, and sign PDFs.
 
-## For AI agents and scripts
+LynxOffice includes on-device AI tools and never uploads your documents. You can get started without an account and choose where to save your files. Learn more at [lynxoffice.com](https://lynxoffice.com/).
+
+## Connect your own AI assistant and automate document work
 
 | Repository | What it is | Install |
 |---|---|---|
-| [lynxoffice-mcp-mac](https://github.com/LynxOffice/lynxoffice-mcp-mac) | An MCP server that lets Claude, Codex or any MCP client read, edit and review your documents on your Mac | `brew install lynxoffice/tap/lynxoffice-mcp` |
-| [lynxoffice-cli-mac](https://github.com/LynxOffice/lynxoffice-cli-mac) | The `lynxoffice` command, for Terminal and scripts | `brew install lynxoffice/tap/lynxoffice` |
+| [lynxoffice-mcp-mac](https://github.com/LynxOffice/lynxoffice-mcp-mac) | An MCP server that lets Claude, Codex, or another compatible MCP client work with local documents on your Mac. [Setup guide](https://lynxoffice.com/mcp/#install) | `brew install lynxoffice/tap/lynxoffice-mcp` |
+| [lynxoffice-cli-mac](https://github.com/LynxOffice/lynxoffice-cli-mac) | The `lynxoffice` command-line tool automates document tasks from Terminal or scripts on your Mac. [Command reference](https://lynxoffice.com/cli/#commands) | `brew install lynxoffice/tap/lynxoffice` |
 | [homebrew-tap](https://github.com/LynxOffice/homebrew-tap) | The Homebrew formulae for both | |
 
-Both need macOS 14 or later, on Apple silicon or Intel.
+The LynxOffice app supports macOS 13 or later. On Mac, the MCP server and command-line tool require macOS 14 or later on Apple silicon or Intel.
+
+Connecting an AI assistant is optional. If you share document content with a cloud-based assistant through MCP or Hand off, that content is subject to the assistant’s data handling policies. The Mac tools process files locally. The Mac MCP server sends anonymous usage counts by default. These counts exclude file names, paths, and contents and can be [turned off](https://lynxoffice.com/privacy-policy/).
 
 ## Links
 
