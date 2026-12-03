@@ -20,7 +20,7 @@ Connecting an AI assistant is optional. If you share document content with a clo
 
 ## Links
 
-[Mac App Store](https://apps.apple.com/app/id6816326304?pt=264933&ct=github-org) · [Microsoft Store](https://apps.microsoft.com/detail/9NZZJKZHMR19?cid=github-org) · [Website](https://lynxoffice.com) · [Support](https://support.kdan.com/)
+[Mac App Store](https://apps.apple.com/app/id6816326304?pt=264933&ct=github-org) · [Microsoft Store](https://apps.microsoft.com/detail/9NZZJKZHMR19?cid=github-org) · [Website](https://lynxoffice.com) · [Support](https://lynxoffice.com/support/)
 
 ---
 
